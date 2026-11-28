@@ -1,0 +1,5 @@
+{
+  "privateColumns": {
+    "public.profiles": ["email"]
+  }
+}
